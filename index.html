@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Villa Aku - Find Your Dream Home</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">Villa Aku.</a>
+            <ul class="nav-links">
+                <li><a href="#home" class="active">Beranda</a></li>
+                <li><a href="#listings">Properti</a></li>
+                <li><a href="#guide">Panduan</a></li>
+                <li><a href="#blog">Blog</a></li>
+                <li><a href="#contact">Kontak</a></li>
+            </ul>
+            <a href="#book" class="btn btn-primary">Pesan Sekarang</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="home" class="hero">
+        <div class="container hero-container">
+            <div class="hero-content">
+                <p class="hero-subtitle">Selamat Datang di Kenyamanan</p>
+                <h1 class="hero-title">Temukan Rumah Impian <br>Anda dengan Mudah.</h1>
+                <p class="hero-desc">Temukan daftar properti terbaik, jelajahi tur virtual, dan terhubung dengan agen
+                    terpercaya dalam hitungan menit.</p>
+
+                <div class="hero-actions">
+                    <a href="#listings" class="btn btn-dark">Lihat Properti</a>
+                    <a href="#learn-more" class="btn btn-outline">Pelajari Lebih Lanjut</a>
+                </div>
+
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <span class="stat-number">1k+</span>
+                        <span class="stat-label">Villa Premium</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">5k+</span>
+                        <span class="stat-label">Tamu Bahagia</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-image-wrapper">
+                <img src="images/hero.jpg" alt="Villa Mewah Bali dengan kolam renang" class="img-responsive">
+                <!-- Simulating the "card" overlay look from the reference if possible -->
+                <div class="hero-card-overlay">
+                    <div class="card-info">
+                        <h3>Villa Mewah Bali</h3>
+                        <p>Rp 5.250.000 / malam</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="container features-container">
+            <div class="feature">
+                <div class="feature-icon"><i class="fa-solid fa-water"></i></div>
+                <div class="feature-text">
+                    <h3>Kolam Renang Pribadi</h3>
+                    <p>Meningkatkan Relaksasi Dan Eksklusivitas</p>
+                </div>
+            </div>
+            <div class="feature">
+                <div class="feature-icon"><i class="fa-solid fa-tree"></i></div>
+                <div class="feature-text">
+                    <h3>Taman Pribadi</h3>
+                    <p>Menyediakan Penghijauan Dan Lingkungan Yang Tenang</p>
+                </div>
+            </div>
+            <div class="feature">
+                <div class="feature-icon"><i class="fa-solid fa-wind"></i></div>
+                <div class="feature-text">
+                    <h3>Balkon Luas</h3>
+                    <p>Menawarkan Pemandangan Indah Dan Relaksasi Luar Ruangan</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Listings Section -->
+    <section id="listings" class="listings">
+        <div class="container">
+            <div class="section-header">
+                <div>
+                    <h2 class="section-title">Hunian Populer</h2>
+                    <p class="section-subtitle">Pilihan villa terbaik yang telah dikurasi.</p>
+                </div>
+                <div class="listing-filters">
+                    <button class="filter-btn active">Apartemen</button>
+                    <button class="filter-btn">Villa</button>
+                    <button class="filter-btn">Penthouse</button>
+                </div>
+            </div>
+
+            <div class="listings-grid">
+                <!-- Listing 1 -->
+                <div class="listing-card">
+                    <div class="listing-image">
+                        <img src="images/property-1.jpg" alt="Massive Royal Mansion" class="img-responsive">
+                    </div>
+                    <div class="listing-details">
+                        <h3>Massive Royal Mansion In The Rock Avakkai</h3>
+                        <p class="listing-desc">Hunian Sempurna Dengan 12 Kamar Tidur, Bioskop Pribadi, Dan Kolam
+                            Renang.</p>
+                        <div class="listing-footer">
+                            <span class="price">Rp 2.000.000.000</span>
+                            <button class="btn-sm">Lihat</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Listing 2 -->
+                <div class="listing-card">
+                    <div class="listing-image">
+                        <img src="images/property-2.jpg" alt="Veril Residence" class="img-responsive">
+                    </div>
+                    <div class="listing-details">
+                        <h3>Veril Residence</h3>
+                        <p class="listing-desc">Hunian Sempurna Dengan 12 Kamar Tidur, Bioskop Pribadi, Dan Kolam
+                            Renang.</p>
+                        <div class="listing-footer">
+                            <span class="price">Rp 3.000.000.000</span>
+                            <button class="btn-sm">Lihat</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Listing 3 -->
+                <div class="listing-card">
+                    <div class="listing-image">
+                        <img src="images/property-3.jpg" alt="Uglanton Villa" class="img-responsive">
+                    </div>
+                    <div class="listing-details">
+                        <h3>Uglanton</h3>
+                        <p class="listing-desc">Hunian Sempurna Dengan 12 Kamar Tidur, Bioskop Pribadi, Dan Kolam
+                            Renang.</p>
+                        <div class="listing-footer">
+                            <span class="price">Rp 2.500.000.000</span>
+                            <button class="btn-sm">Lihat</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- User Guide Section -->
+    <section id="guide" class="guide">
+        <div class="container guide-container">
+            <div class="guide-content">
+                <h2 class="guide-title">Panduan pengguna<br>untuk pemula</h2>
+                <div class="quote-icon"><i class="fa-solid fa-quote-left"></i></div>
+            </div>
+            <div class="guide-steps">
+                <div class="step-item">
+                    <h3>Langkah 1</h3>
+                    <p>Cari - Gunakan Filter Untuk Menemukan Properti Yang Sesuai Kebutuhan Anda.</p>
+                </div>
+                <div class="step-item">
+                    <h3>Langkah 2</h3>
+                    <p>Pilih - Lihat Detail Properti Dan Bandingkan Dengan Yang Lain.</p>
+                </div>
+                <div class="step-item">
+                    <h3>Langkah 3</h3>
+                    <p>Kontak - Hubungi Agen Atau Pemilik Properti Untuk Informasi Lebih Lanjut.</p>
+                </div>
+                <div class="step-item">
+                    <h3>Langkah 4</h3>
+                    <p>Kesepakatan - Lakukan Negosiasi Dan Dapatkan Rumah Impian Anda.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials">
+        <div class="container">
+            <h2 class="section-title center">Kata Klien Puas</h2>
+            <div class="testimonial-card">
+                <div class="testimonial-image">
+                    <img src="images/testimonial-1.jpg" alt="Interior Ruang Tamu Mewah" class="img-responsive">
+                </div>
+                <div class="testimonial-content">
+                    <div class="client-info">
+                        <div class="client-avatar">
+                            <img src="images/avatar-1.jpg" alt="Bashir Abdullah" class="img-responsive"
+                                style="border-radius: 50%;">
+                        </div>
+                        <div>
+                            <h4>Bashir Abdullah!</h4>
+                            <div class="stars">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="testimonial-text">"Saya Menghabiskan Waktu Berbulan-bulan Mencari Sendiri. Akhirnya...
+                        Dalam Hitungan Hari, Saya Menemukan Rumah Impian Saya, Terhubung Dengan Agen, Dan Menyelesaikan
+                        Kesepakatan Dengan Cepat."</p>
+                    <button class="btn btn-dark">Lihat Lebih Banyak <i class="fa-solid fa-arrow-right"></i></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats-section">
+        <div class="container stats-container">
+            <div class="stats-list">
+                <div class="stat-block">
+                    <h3>10+ Juta</h3>
+                    <p>Pengunjung setiap tahun yang mempercayai layanan kami untuk akomodasi liburan mereka di Bali.</p>
+                </div>
+                <div class="stat-block">
+                    <h3>8x Lebih</h3>
+                    <p>Cepat dalam proses pemesanan dan konfirmasi dibandingkan kompetitor lainnya.</p>
+                </div>
+                <div class="stat-block">
+                    <h3>1+ Juta</h3>
+                    <p>Properti terdaftar yang telah diverifikasi kualitas dan kenyamanannya untuk Anda.</p>
+                </div>
+            </div>
+            <div class="stats-content-right">
+                <div class="stats-image">
+                    <img src="images/stats.jpg" alt="Transformasi Real Estate" class="img-responsive">
+                </div>
+                <div class="stats-info">
+                    <h3>Bali, Indonesia. Transformasi Real Estate.</h3>
+                    <p>Rasakan transformasi real estate yang luar biasa yang menghubungkan penghuni dengan arsitektur
+                        modern dan solusi cerdas. Kami menghadirkan pengalaman menginap yang tak terlupakan dengan
+                        sentuhan kemewahan dan kenyamanan.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Section -->
+    <section id="blog" class="blog">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Blog Section</h2>
+                <div class="nav-arrows">
+                    <button class="arrow-btn"><i class="fa-solid fa-chevron-left"></i></button>
+                    <button class="arrow-btn"><i class="fa-solid fa-chevron-right"></i></button>
+                </div>
+            </div>
+            <div class="blog-grid">
+                <!-- Blog 1 -->
+                <div class="blog-card">
+                    <div class="blog-image">
+                        <img src="images/blog-1.jpg" alt="Desain Interior" class="img-responsive">
+                    </div>
+                    <div class="blog-content">
+                        <h4>Inovasi Desain Interior Di Pasar Real Estate.</h4>
+                        <div class="blog-footer">
+                            <span>12 Jan 2026</span>
+                            <button class="btn-icon"><i class="fa-solid fa-arrow-right"></i></button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Blog 2 -->
+                <div class="blog-card">
+                    <div class="blog-image">
+                        <img src="images/blog-2.jpg" alt="Desain Interior" class="img-responsive">
+                    </div>
+                    <div class="blog-content">
+                        <h4>Inovasi Desain Interior Di Pasar Real Estate.</h4>
+                        <div class="blog-footer">
+                            <span>12 Jan 2026</span>
+                            <button class="btn-icon"><i class="fa-solid fa-arrow-right"></i></button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Blog 3 -->
+                <div class="blog-card">
+                    <div class="blog-image">
+                        <img src="images/blog-3.jpg" alt="Desain Interior" class="img-responsive">
+                    </div>
+                    <div class="blog-content">
+                        <h4>Inovasi Desain Interior Di Pasar Real Estate.</h4>
+                        <div class="blog-footer">
+                            <span>12 Jan 2026</span>
+                            <button class="btn-icon"><i class="fa-solid fa-arrow-right"></i></button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Blog 4 -->
+                <div class="blog-card">
+                    <div class="blog-image">
+                        <img src="images/blog-4.jpg" alt="Desain Interior" class="img-responsive">
+                    </div>
+                    <div class="blog-content">
+                        <h4>Inovasi Desain Interior Di Pasar Real Estate.</h4>
+                        <div class="blog-footer">
+                            <span>12 Jan 2026</span>
+                            <button class="btn-icon"><i class="fa-solid fa-arrow-right"></i></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services">
+        <div class="container">
+            <h2 class="section-title center">Layanan</h2>
+            <div class="services-grid">
+                <div class="service-card dark">
+                    <span class="service-number">01</span>
+                    <h3>Desain<br>Furnitur</h3>
+                    <p>Desain furnitur memiliki pengaruh besar terhadap estetika, suasana, dan kegunaan suatu area,
+                        memberikan efek mendalam pada pengalaman sehari-hari kita.</p>
+                </div>
+                <div class="service-card light">
+                    <span class="service-number">02</span>
+                    <h3>Detail<br>Interior</h3>
+                    <p>Menggabungkan detail interior memperkenalkan dimensi, kualitas taktil, dan elemen visual yang
+                        menawan pada ruangan, meningkatkan desain keseluruhan.</p>
+                </div>
+                <div class="service-card light">
+                    <span class="service-number">03</span>
+                    <h3>Renovasi<br>Rumah</h3>
+                    <p>Meningkatkan nilai properti Anda dengan renovasi yang cerdas, efisien, dan estetis, mengubah
+                        rumah lama menjadi hunian modern yang nyaman.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container contact-container">
+            <div class="contact-info">
+                <h2 class="section-title">Hubungi Kami</h2>
+                <p class="section-subtitle">Punya pertanyaan atau ingin memesan? Kami siap membantu.</p>
+                <div class="contact-details">
+                    <div class="contact-item">
+                        <i class="fa-solid fa-location-dot"></i>
+                        <p>Jalan Raya Seminyak No. 123, Bali, Indonesia</p>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fa-solid fa-phone"></i>
+                        <p>+62 812 3456 7890</p>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fa-solid fa-envelope"></i>
+                        <p>info@villaaku.com</p>
+                    </div>
+                </div>
+            </div>
+            <div class="contact-form-wrapper">
+                <form class="contact-form">
+                    <div class="form-group">
+                        <label for="name">Nama</label>
+                        <input type="text" id="name" placeholder="Nama Lengkap Anda">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" placeholder="Alamat Email Anda">
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Pesan</label>
+                        <textarea id="message" rows="4" placeholder="Tulis pesan Anda disini..."></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Kirim Pesan</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-col">
+                <h3>Villa Aku.</h3>
+                <p>Membawa Anda lebih dekat ke rumah impian Anda.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Perusahaan</h4>
+                <ul>
+                    <li><a href="#">Tentang Kami</a></li>
+                    <li><a href="#">Karir</a></li>
+                    <li><a href="#">Kontak</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Bantuan</h4>
+                <ul>
+                    <li><a href="#">FAQ</a></li>
+                    <li><a href="#">Syarat & Ketentuan</a></li>
+                    <li><a href="#">Kebijakan Privasi</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Sosial</h4>
+                <div class="social-links">
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="container copyright">
+            <p>&copy; 2026 Villa Aku. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
